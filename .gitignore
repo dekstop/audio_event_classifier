@@ -1,0 +1,6 @@
+*.log
+env
+.DS_Store
+.zed
+.python-version
+yamnet_class_map.csv

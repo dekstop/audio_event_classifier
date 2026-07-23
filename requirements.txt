@@ -1,0 +1,9 @@
+tensorflow-macos
+tensorflow-metal
+tensorflow-hub
+librosa
+soundfile
+numpy
+pandas
+matplotlib
+tqdm
